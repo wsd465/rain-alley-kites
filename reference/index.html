@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>雨巷风筝 · Rain Alley</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#0b2429}
+body{display:grid;place-items:center;user-select:none;touch-action:none}
+main{position:relative;width:min(100vw,177.77778vh);aspect-ratio:16/9;box-shadow:0 0 50px #041416}
+canvas{display:block;width:100%;height:100%;outline:none}
+nav{display:none;position:absolute;bottom:5%;inset-inline:3%;pointer-events:none}
+button{background:#112f36cf;color:#fff6d1;border:2px solid #faeabe90;width:10%;aspect-ratio:1;border-radius:50%;font:700 min(4vw,7vh) sans-serif;pointer-events:auto;touch-action:none}
+button:last-child{margin-left:auto;background:#ac422be8}
+button.down{background:#e99639;color:#17333a}
+@media (pointer:coarse),(max-width:800px){main[data-play="true"] nav{display:flex;gap:2%}}
+</style>
+</head>
+<body>
+<main><canvas id="game" width="1280" height="720" tabindex="0" aria-label="雨巷风筝。回车开始，左右方向键移动，长按空格借风跳跃，P 暂停，R 重新开始，M 切换声音。"></canvas>
+<nav><button data-key="left" aria-label="向左">◀</button><button data-key="right" aria-label="向右">▶</button><button data-key="jump" aria-label="跳跃">跃</button></nav></main>
+<script src="game.js"></script><script src="art.js"></script><script src="view.js"></script><script src="play.js"></script>
+</body></html>

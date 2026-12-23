@@ -1,0 +1,1558 @@
+{
+  "game": "雨巷风筝",
+  "version": "1.0.0",
+  "timeUTC": "2026-12-23T15:45:13.631Z",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "hz": 60,
+  "passed": 7,
+  "total": 7,
+  "results": [
+    {
+      "id": "R1",
+      "name": "长按借风，取得第一只风筝",
+      "pass": true,
+      "expected": {
+        "launchX": 257.8,
+        "landing": 1,
+        "landingY": 330,
+        "kites": 1,
+        "wind": true,
+        "gainAtLeast210": true
+      },
+      "actual": {
+        "launchX": 257.8,
+        "landing": 1,
+        "landingY": 330,
+        "kites": 1,
+        "wind": true,
+        "gainAtLeast210": true
+      },
+      "input": [
+        {
+          "command": "start"
+        },
+        {
+          "frames": 114,
+          "right": [
+            [
+              0,
+              114
+            ]
+          ],
+          "jump": [
+            [
+              24,
+              111
+            ]
+          ]
+        }
+      ],
+      "frames": 114,
+      "minimumFootY": 141.99,
+      "riseFromSpawn": 398.01,
+      "landings": [
+        {
+          "frame": 103,
+          "event": "land",
+          "stage": 1,
+          "x": 624.4,
+          "y": 330,
+          "roof": 1,
+          "kites": 0
+        }
+      ],
+      "events": [
+        {
+          "frame": 0,
+          "event": "start",
+          "stage": 1,
+          "x": 150,
+          "y": 540,
+          "roof": 0,
+          "kites": 0
+        },
+        {
+          "frame": 25,
+          "event": "jump",
+          "stage": 1,
+          "x": 257.8,
+          "y": 529.01,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 28,
+          "event": "wind",
+          "stage": 1,
+          "x": 271.9,
+          "y": 498.86,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 103,
+          "event": "land",
+          "stage": 1,
+          "x": 624.4,
+          "y": 330,
+          "roof": 1,
+          "kites": 0
+        },
+        {
+          "frame": 114,
+          "event": "kite",
+          "stage": 1,
+          "x": 676.1,
+          "y": 330,
+          "roof": 1,
+          "kites": 1
+        }
+      ],
+      "final": {
+        "mode": "clear",
+        "level": 0,
+        "count": 1,
+        "tick": 114,
+        "elapsed": 114,
+        "falls": 0,
+        "delay": 87,
+        "flash": 0,
+        "event": "kite",
+        "x": 676.1000000000007,
+        "y": 330,
+        "vx": 0,
+        "vy": 0,
+        "roof": 1,
+        "checkpoint": 1,
+        "coyote": 6,
+        "buffer": 0,
+        "lift": 0,
+        "wind": false,
+        "held": false,
+        "facing": 1
+      },
+      "screenshot": "evidence/R1.png"
+    },
+    {
+      "id": "R2",
+      "name": "轻点短跳，落回低台",
+      "pass": true,
+      "expected": {
+        "launchX": 257.8,
+        "landing": 0,
+        "landingY": 540,
+        "kites": 0,
+        "wind": false,
+        "shortArc": true,
+        "falls": 0
+      },
+      "actual": {
+        "launchX": 257.8,
+        "landing": 0,
+        "landingY": 540,
+        "kites": 0,
+        "wind": false,
+        "shortArc": true,
+        "falls": 0
+      },
+      "input": [
+        {
+          "command": "start"
+        },
+        {
+          "frames": 38,
+          "right": [
+            [
+              0,
+              38
+            ]
+          ],
+          "jump": [
+            [
+              24,
+              25
+            ]
+          ]
+        }
+      ],
+      "frames": 38,
+      "minimumFootY": 521.71,
+      "riseFromSpawn": 18.29,
+      "landings": [
+        {
+          "frame": 38,
+          "event": "land",
+          "stage": 1,
+          "x": 318.9,
+          "y": 540,
+          "roof": 0,
+          "kites": 0
+        }
+      ],
+      "events": [
+        {
+          "frame": 0,
+          "event": "start",
+          "stage": 1,
+          "x": 150,
+          "y": 540,
+          "roof": 0,
+          "kites": 0
+        },
+        {
+          "frame": 25,
+          "event": "jump",
+          "stage": 1,
+          "x": 257.8,
+          "y": 529.01,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 38,
+          "event": "land",
+          "stage": 1,
+          "x": 318.9,
+          "y": 540,
+          "roof": 0,
+          "kites": 0
+        }
+      ],
+      "final": {
+        "mode": "play",
+        "level": 0,
+        "count": 0,
+        "tick": 38,
+        "elapsed": 38,
+        "falls": 0,
+        "delay": 0,
+        "flash": 0,
+        "event": "land",
+        "x": 318.89999999999964,
+        "y": 540,
+        "vx": 4.7,
+        "vy": 0,
+        "roof": 0,
+        "checkpoint": 0,
+        "coyote": 0,
+        "buffer": 0,
+        "lift": 0,
+        "wind": false,
+        "held": false,
+        "facing": 1
+      },
+      "screenshot": "evidence/R2.png"
+    },
+    {
+      "id": "R3",
+      "name": "完整通关后重新开始",
+      "pass": true,
+      "expected": {
+        "before": "won",
+        "collected": 3,
+        "mode": "play",
+        "stage": 1,
+        "x": 150,
+        "y": 540,
+        "roof": 0,
+        "kites": 0,
+        "falls": 0,
+        "elapsed": 0,
+        "clean": true
+      },
+      "actual": {
+        "before": "won",
+        "collected": 3,
+        "mode": "play",
+        "stage": 1,
+        "x": 150,
+        "y": 540,
+        "roof": 0,
+        "kites": 0,
+        "falls": 0,
+        "elapsed": 0,
+        "clean": true
+      },
+      "input": [
+        {
+          "command": "start"
+        },
+        {
+          "frames": 114,
+          "right": [
+            [
+              0,
+              114
+            ]
+          ],
+          "jump": [
+            [
+              24,
+              111
+            ]
+          ]
+        },
+        {
+          "frames": 87
+        },
+        {
+          "frames": 195,
+          "right": [
+            [
+              0,
+              195
+            ]
+          ],
+          "jump": [
+            [
+              27,
+              70
+            ],
+            [
+              91,
+              170
+            ]
+          ]
+        },
+        {
+          "frames": 87
+        },
+        {
+          "frames": 225,
+          "right": [
+            [
+              0,
+              225
+            ]
+          ],
+          "jump": [
+            [
+              14,
+              83
+            ],
+            [
+              99,
+              139
+            ],
+            [
+              158,
+              220
+            ]
+          ]
+        },
+        {
+          "command": "restart"
+        }
+      ],
+      "frames": 708,
+      "minimumFootY": 98.73,
+      "riseFromSpawn": 441.27,
+      "landings": [
+        {
+          "frame": 103,
+          "event": "land",
+          "stage": 1,
+          "x": 624.4,
+          "y": 330,
+          "roof": 1,
+          "kites": 0
+        },
+        {
+          "frame": 271,
+          "event": "land",
+          "stage": 2,
+          "x": 444.3,
+          "y": 465,
+          "roof": 1,
+          "kites": 1
+        },
+        {
+          "frame": 366,
+          "event": "land",
+          "stage": 2,
+          "x": 875.37,
+          "y": 255,
+          "roof": 2,
+          "kites": 1
+        },
+        {
+          "frame": 580,
+          "event": "land",
+          "stage": 3,
+          "x": 556.2,
+          "y": 373,
+          "roof": 1,
+          "kites": 2
+        },
+        {
+          "frame": 638,
+          "event": "land",
+          "stage": 3,
+          "x": 828.8,
+          "y": 447,
+          "roof": 2,
+          "kites": 2
+        },
+        {
+          "frame": 708,
+          "event": "land",
+          "stage": 3,
+          "x": 1156.67,
+          "y": 198,
+          "roof": 3,
+          "kites": 3
+        }
+      ],
+      "events": [
+        {
+          "frame": 0,
+          "event": "start",
+          "stage": 1,
+          "x": 150,
+          "y": 540,
+          "roof": 0,
+          "kites": 0
+        },
+        {
+          "frame": 25,
+          "event": "jump",
+          "stage": 1,
+          "x": 257.8,
+          "y": 529.01,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 28,
+          "event": "wind",
+          "stage": 1,
+          "x": 271.9,
+          "y": 498.86,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 103,
+          "event": "land",
+          "stage": 1,
+          "x": 624.4,
+          "y": 330,
+          "roof": 1,
+          "kites": 0
+        },
+        {
+          "frame": 114,
+          "event": "kite",
+          "stage": 1,
+          "x": 676.1,
+          "y": 330,
+          "roof": 1,
+          "kites": 1
+        },
+        {
+          "frame": 201,
+          "event": "next",
+          "stage": 2,
+          "x": 125,
+          "y": 552,
+          "roof": 0,
+          "kites": 1
+        },
+        {
+          "frame": 229,
+          "event": "jump",
+          "stage": 2,
+          "x": 246.9,
+          "y": 541.01,
+          "roof": -1,
+          "kites": 1
+        },
+        {
+          "frame": 271,
+          "event": "land",
+          "stage": 2,
+          "x": 444.3,
+          "y": 465,
+          "roof": 1,
+          "kites": 1
+        },
+        {
+          "frame": 293,
+          "event": "wind",
+          "stage": 2,
+          "x": 532.27,
+          "y": 455.6,
+          "roof": -1,
+          "kites": 1
+        },
+        {
+          "frame": 366,
+          "event": "land",
+          "stage": 2,
+          "x": 875.37,
+          "y": 255,
+          "roof": 2,
+          "kites": 1
+        },
+        {
+          "frame": 396,
+          "event": "kite",
+          "stage": 2,
+          "x": 1016.37,
+          "y": 255,
+          "roof": 2,
+          "kites": 2
+        },
+        {
+          "frame": 483,
+          "event": "next",
+          "stage": 3,
+          "x": 110,
+          "y": 580,
+          "roof": 0,
+          "kites": 2
+        },
+        {
+          "frame": 498,
+          "event": "wind",
+          "stage": 3,
+          "x": 170.8,
+          "y": 570.6,
+          "roof": -1,
+          "kites": 2
+        },
+        {
+          "frame": 580,
+          "event": "land",
+          "stage": 3,
+          "x": 556.2,
+          "y": 373,
+          "roof": 1,
+          "kites": 2
+        },
+        {
+          "frame": 583,
+          "event": "jump",
+          "stage": 3,
+          "x": 570.3,
+          "y": 362.01,
+          "roof": -1,
+          "kites": 2
+        },
+        {
+          "frame": 638,
+          "event": "land",
+          "stage": 3,
+          "x": 828.8,
+          "y": 447,
+          "roof": 2,
+          "kites": 2
+        },
+        {
+          "frame": 642,
+          "event": "wind",
+          "stage": 3,
+          "x": 846.47,
+          "y": 437.6,
+          "roof": -1,
+          "kites": 2
+        },
+        {
+          "frame": 708,
+          "event": "land",
+          "stage": 3,
+          "x": 1156.67,
+          "y": 198,
+          "roof": 3,
+          "kites": 3
+        },
+        {
+          "frame": 708,
+          "event": "kite",
+          "stage": 3,
+          "x": 1156.67,
+          "y": 198,
+          "roof": 3,
+          "kites": 3
+        },
+        {
+          "frame": 708,
+          "event": "restart",
+          "stage": 1,
+          "x": 150,
+          "y": 540,
+          "roof": 0,
+          "kites": 0
+        }
+      ],
+      "final": {
+        "mode": "play",
+        "level": 0,
+        "count": 0,
+        "tick": 0,
+        "elapsed": 0,
+        "falls": 0,
+        "delay": 0,
+        "flash": 0,
+        "event": "start",
+        "x": 150,
+        "y": 540,
+        "vx": 0,
+        "vy": 0,
+        "roof": 0,
+        "checkpoint": 0,
+        "coyote": 6,
+        "buffer": 0,
+        "lift": 0,
+        "wind": false,
+        "held": false,
+        "facing": 1
+      },
+      "screenshot": "evidence/R3.png"
+    },
+    {
+      "id": "R4",
+      "name": "连续三关，收齐结算",
+      "pass": true,
+      "expected": {
+        "mode": "won",
+        "kites": 3,
+        "sequence": "1,2,3",
+        "falls": 0,
+        "rides": 2
+      },
+      "actual": {
+        "mode": "won",
+        "kites": 3,
+        "sequence": "1,2,3",
+        "falls": 0,
+        "rides": 2
+      },
+      "input": [
+        {
+          "command": "start"
+        },
+        {
+          "frames": 114,
+          "right": [
+            [
+              0,
+              114
+            ]
+          ],
+          "jump": [
+            [
+              24,
+              111
+            ]
+          ]
+        },
+        {
+          "frames": 87
+        },
+        {
+          "frames": 195,
+          "right": [
+            [
+              0,
+              195
+            ]
+          ],
+          "jump": [
+            [
+              27,
+              70
+            ],
+            [
+              91,
+              170
+            ]
+          ]
+        },
+        {
+          "frames": 87
+        },
+        {
+          "frames": 225,
+          "right": [
+            [
+              0,
+              225
+            ]
+          ],
+          "jump": [
+            [
+              14,
+              83
+            ],
+            [
+              99,
+              139
+            ],
+            [
+              158,
+              220
+            ]
+          ]
+        }
+      ],
+      "frames": 708,
+      "minimumFootY": 98.73,
+      "riseFromSpawn": 441.27,
+      "landings": [
+        {
+          "frame": 103,
+          "event": "land",
+          "stage": 1,
+          "x": 624.4,
+          "y": 330,
+          "roof": 1,
+          "kites": 0
+        },
+        {
+          "frame": 271,
+          "event": "land",
+          "stage": 2,
+          "x": 444.3,
+          "y": 465,
+          "roof": 1,
+          "kites": 1
+        },
+        {
+          "frame": 366,
+          "event": "land",
+          "stage": 2,
+          "x": 875.37,
+          "y": 255,
+          "roof": 2,
+          "kites": 1
+        },
+        {
+          "frame": 580,
+          "event": "land",
+          "stage": 3,
+          "x": 556.2,
+          "y": 373,
+          "roof": 1,
+          "kites": 2
+        },
+        {
+          "frame": 638,
+          "event": "land",
+          "stage": 3,
+          "x": 828.8,
+          "y": 447,
+          "roof": 2,
+          "kites": 2
+        },
+        {
+          "frame": 708,
+          "event": "land",
+          "stage": 3,
+          "x": 1156.67,
+          "y": 198,
+          "roof": 3,
+          "kites": 3
+        }
+      ],
+      "events": [
+        {
+          "frame": 0,
+          "event": "start",
+          "stage": 1,
+          "x": 150,
+          "y": 540,
+          "roof": 0,
+          "kites": 0
+        },
+        {
+          "frame": 25,
+          "event": "jump",
+          "stage": 1,
+          "x": 257.8,
+          "y": 529.01,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 28,
+          "event": "wind",
+          "stage": 1,
+          "x": 271.9,
+          "y": 498.86,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 103,
+          "event": "land",
+          "stage": 1,
+          "x": 624.4,
+          "y": 330,
+          "roof": 1,
+          "kites": 0
+        },
+        {
+          "frame": 114,
+          "event": "kite",
+          "stage": 1,
+          "x": 676.1,
+          "y": 330,
+          "roof": 1,
+          "kites": 1
+        },
+        {
+          "frame": 201,
+          "event": "next",
+          "stage": 2,
+          "x": 125,
+          "y": 552,
+          "roof": 0,
+          "kites": 1
+        },
+        {
+          "frame": 229,
+          "event": "jump",
+          "stage": 2,
+          "x": 246.9,
+          "y": 541.01,
+          "roof": -1,
+          "kites": 1
+        },
+        {
+          "frame": 271,
+          "event": "land",
+          "stage": 2,
+          "x": 444.3,
+          "y": 465,
+          "roof": 1,
+          "kites": 1
+        },
+        {
+          "frame": 293,
+          "event": "wind",
+          "stage": 2,
+          "x": 532.27,
+          "y": 455.6,
+          "roof": -1,
+          "kites": 1
+        },
+        {
+          "frame": 366,
+          "event": "land",
+          "stage": 2,
+          "x": 875.37,
+          "y": 255,
+          "roof": 2,
+          "kites": 1
+        },
+        {
+          "frame": 396,
+          "event": "kite",
+          "stage": 2,
+          "x": 1016.37,
+          "y": 255,
+          "roof": 2,
+          "kites": 2
+        },
+        {
+          "frame": 483,
+          "event": "next",
+          "stage": 3,
+          "x": 110,
+          "y": 580,
+          "roof": 0,
+          "kites": 2
+        },
+        {
+          "frame": 498,
+          "event": "wind",
+          "stage": 3,
+          "x": 170.8,
+          "y": 570.6,
+          "roof": -1,
+          "kites": 2
+        },
+        {
+          "frame": 580,
+          "event": "land",
+          "stage": 3,
+          "x": 556.2,
+          "y": 373,
+          "roof": 1,
+          "kites": 2
+        },
+        {
+          "frame": 583,
+          "event": "jump",
+          "stage": 3,
+          "x": 570.3,
+          "y": 362.01,
+          "roof": -1,
+          "kites": 2
+        },
+        {
+          "frame": 638,
+          "event": "land",
+          "stage": 3,
+          "x": 828.8,
+          "y": 447,
+          "roof": 2,
+          "kites": 2
+        },
+        {
+          "frame": 642,
+          "event": "wind",
+          "stage": 3,
+          "x": 846.47,
+          "y": 437.6,
+          "roof": -1,
+          "kites": 2
+        },
+        {
+          "frame": 708,
+          "event": "land",
+          "stage": 3,
+          "x": 1156.67,
+          "y": 198,
+          "roof": 3,
+          "kites": 3
+        },
+        {
+          "frame": 708,
+          "event": "kite",
+          "stage": 3,
+          "x": 1156.67,
+          "y": 198,
+          "roof": 3,
+          "kites": 3
+        }
+      ],
+      "final": {
+        "mode": "won",
+        "level": 2,
+        "count": 3,
+        "tick": 225,
+        "elapsed": 534,
+        "falls": 0,
+        "delay": 87,
+        "flash": 0,
+        "event": "kite",
+        "x": 1156.6707768861502,
+        "y": 198,
+        "vx": 0,
+        "vy": 0,
+        "roof": 3,
+        "checkpoint": 3,
+        "coyote": 0,
+        "buffer": 0,
+        "lift": 0,
+        "wind": false,
+        "held": false,
+        "facing": 1
+      },
+      "screenshot": "evidence/R4.png"
+    },
+    {
+      "id": "R5",
+      "name": "落水回到最近的固定屋檐",
+      "pass": true,
+      "expected": {
+        "stage": 3,
+        "x": 482.8,
+        "y": 373,
+        "roof": 1,
+        "kites": 2,
+        "falls": 1
+      },
+      "actual": {
+        "stage": 3,
+        "x": 482.8,
+        "y": 373,
+        "roof": 1,
+        "kites": 2,
+        "falls": 1
+      },
+      "input": [
+        {
+          "command": "start"
+        },
+        {
+          "frames": 114,
+          "right": [
+            [
+              0,
+              114
+            ]
+          ],
+          "jump": [
+            [
+              24,
+              111
+            ]
+          ]
+        },
+        {
+          "frames": 87
+        },
+        {
+          "frames": 195,
+          "right": [
+            [
+              0,
+              195
+            ]
+          ],
+          "jump": [
+            [
+              27,
+              70
+            ],
+            [
+              91,
+              170
+            ]
+          ]
+        },
+        {
+          "frames": 87
+        },
+        {
+          "frames": 97,
+          "right": [
+            [
+              0,
+              97
+            ]
+          ],
+          "jump": [
+            [
+              14,
+              83
+            ]
+          ]
+        },
+        {
+          "frames": 115,
+          "left": [
+            [
+              0,
+              59
+            ]
+          ]
+        }
+      ],
+      "frames": 695,
+      "minimumFootY": 98.73,
+      "riseFromSpawn": 441.27,
+      "landings": [
+        {
+          "frame": 103,
+          "event": "land",
+          "stage": 1,
+          "x": 624.4,
+          "y": 330,
+          "roof": 1,
+          "kites": 0
+        },
+        {
+          "frame": 271,
+          "event": "land",
+          "stage": 2,
+          "x": 444.3,
+          "y": 465,
+          "roof": 1,
+          "kites": 1
+        },
+        {
+          "frame": 366,
+          "event": "land",
+          "stage": 2,
+          "x": 875.37,
+          "y": 255,
+          "roof": 2,
+          "kites": 1
+        },
+        {
+          "frame": 580,
+          "event": "land",
+          "stage": 3,
+          "x": 556.2,
+          "y": 373,
+          "roof": 1,
+          "kites": 2
+        }
+      ],
+      "events": [
+        {
+          "frame": 0,
+          "event": "start",
+          "stage": 1,
+          "x": 150,
+          "y": 540,
+          "roof": 0,
+          "kites": 0
+        },
+        {
+          "frame": 25,
+          "event": "jump",
+          "stage": 1,
+          "x": 257.8,
+          "y": 529.01,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 28,
+          "event": "wind",
+          "stage": 1,
+          "x": 271.9,
+          "y": 498.86,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 103,
+          "event": "land",
+          "stage": 1,
+          "x": 624.4,
+          "y": 330,
+          "roof": 1,
+          "kites": 0
+        },
+        {
+          "frame": 114,
+          "event": "kite",
+          "stage": 1,
+          "x": 676.1,
+          "y": 330,
+          "roof": 1,
+          "kites": 1
+        },
+        {
+          "frame": 201,
+          "event": "next",
+          "stage": 2,
+          "x": 125,
+          "y": 552,
+          "roof": 0,
+          "kites": 1
+        },
+        {
+          "frame": 229,
+          "event": "jump",
+          "stage": 2,
+          "x": 246.9,
+          "y": 541.01,
+          "roof": -1,
+          "kites": 1
+        },
+        {
+          "frame": 271,
+          "event": "land",
+          "stage": 2,
+          "x": 444.3,
+          "y": 465,
+          "roof": 1,
+          "kites": 1
+        },
+        {
+          "frame": 293,
+          "event": "wind",
+          "stage": 2,
+          "x": 532.27,
+          "y": 455.6,
+          "roof": -1,
+          "kites": 1
+        },
+        {
+          "frame": 366,
+          "event": "land",
+          "stage": 2,
+          "x": 875.37,
+          "y": 255,
+          "roof": 2,
+          "kites": 1
+        },
+        {
+          "frame": 396,
+          "event": "kite",
+          "stage": 2,
+          "x": 1016.37,
+          "y": 255,
+          "roof": 2,
+          "kites": 2
+        },
+        {
+          "frame": 483,
+          "event": "next",
+          "stage": 3,
+          "x": 110,
+          "y": 580,
+          "roof": 0,
+          "kites": 2
+        },
+        {
+          "frame": 498,
+          "event": "wind",
+          "stage": 3,
+          "x": 170.8,
+          "y": 570.6,
+          "roof": -1,
+          "kites": 2
+        },
+        {
+          "frame": 580,
+          "event": "land",
+          "stage": 3,
+          "x": 556.2,
+          "y": 373,
+          "roof": 1,
+          "kites": 2
+        },
+        {
+          "frame": 670,
+          "event": "fall",
+          "stage": 3,
+          "x": 482.8,
+          "y": 373,
+          "roof": 1,
+          "kites": 2
+        }
+      ],
+      "final": {
+        "mode": "play",
+        "level": 2,
+        "count": 2,
+        "tick": 212,
+        "elapsed": 521,
+        "falls": 1,
+        "delay": 0,
+        "flash": 23,
+        "event": "",
+        "x": 482.8,
+        "y": 373,
+        "vx": 0,
+        "vy": 0,
+        "roof": 1,
+        "checkpoint": 1,
+        "coyote": 6,
+        "buffer": 0,
+        "lift": 0,
+        "wind": false,
+        "held": false,
+        "facing": 1
+      },
+      "screenshot": "evidence/R5.png"
+    },
+    {
+      "id": "R6",
+      "name": "空中暂停 90 帧再继续",
+      "pass": true,
+      "expected": {
+        "frozen": true,
+        "mode": "play",
+        "elapsed": 37,
+        "rising": true
+      },
+      "actual": {
+        "frozen": true,
+        "mode": "play",
+        "elapsed": 37,
+        "rising": true
+      },
+      "input": [
+        {
+          "command": "start"
+        },
+        {
+          "frames": 36,
+          "right": [
+            [
+              0,
+              36
+            ]
+          ],
+          "jump": [
+            [
+              24,
+              36
+            ]
+          ]
+        },
+        {
+          "command": "pause"
+        },
+        {
+          "frames": 90
+        },
+        {
+          "command": "pause"
+        },
+        {
+          "frames": 1,
+          "jump": [
+            [
+              0,
+              1
+            ]
+          ]
+        }
+      ],
+      "frames": 127,
+      "minimumFootY": 414.26,
+      "riseFromSpawn": 125.74,
+      "landings": [],
+      "events": [
+        {
+          "frame": 0,
+          "event": "start",
+          "stage": 1,
+          "x": 150,
+          "y": 540,
+          "roof": 0,
+          "kites": 0
+        },
+        {
+          "frame": 25,
+          "event": "jump",
+          "stage": 1,
+          "x": 257.8,
+          "y": 529.01,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 28,
+          "event": "wind",
+          "stage": 1,
+          "x": 271.9,
+          "y": 498.86,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 36,
+          "event": "pause",
+          "stage": 1,
+          "x": 309.5,
+          "y": 423.66,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 126,
+          "event": "pause",
+          "stage": 1,
+          "x": 309.5,
+          "y": 423.66,
+          "roof": -1,
+          "kites": 0
+        }
+      ],
+      "final": {
+        "mode": "play",
+        "level": 0,
+        "count": 0,
+        "tick": 37,
+        "elapsed": 37,
+        "falls": 0,
+        "delay": 0,
+        "flash": 0,
+        "event": "",
+        "x": 313.52999999999963,
+        "y": 414.26000000000016,
+        "vx": 4.03,
+        "vy": -9.4,
+        "roof": -1,
+        "checkpoint": 0,
+        "coyote": 0,
+        "buffer": 0,
+        "lift": 10,
+        "wind": true,
+        "held": true,
+        "facing": 1
+      },
+      "screenshot": "evidence/R6.png"
+    },
+    {
+      "id": "R7",
+      "name": "移动平台随行，无输入时不滑落",
+      "pass": true,
+      "expected": {
+        "stage": 2,
+        "roof": 1,
+        "carried": true,
+        "kites": 1
+      },
+      "actual": {
+        "stage": 2,
+        "roof": 1,
+        "carried": true,
+        "kites": 1
+      },
+      "input": [
+        {
+          "command": "start"
+        },
+        {
+          "frames": 114,
+          "right": [
+            [
+              0,
+              114
+            ]
+          ],
+          "jump": [
+            [
+              24,
+              111
+            ]
+          ]
+        },
+        {
+          "frames": 87
+        },
+        {
+          "frames": 70,
+          "right": [
+            [
+              0,
+              70
+            ]
+          ],
+          "jump": [
+            [
+              27,
+              70
+            ]
+          ]
+        },
+        {
+          "frames": 82
+        }
+      ],
+      "frames": 353,
+      "minimumFootY": 141.99,
+      "riseFromSpawn": 398.01,
+      "landings": [
+        {
+          "frame": 103,
+          "event": "land",
+          "stage": 1,
+          "x": 624.4,
+          "y": 330,
+          "roof": 1,
+          "kites": 0
+        },
+        {
+          "frame": 271,
+          "event": "land",
+          "stage": 2,
+          "x": 444.3,
+          "y": 465,
+          "roof": 1,
+          "kites": 1
+        }
+      ],
+      "events": [
+        {
+          "frame": 0,
+          "event": "start",
+          "stage": 1,
+          "x": 150,
+          "y": 540,
+          "roof": 0,
+          "kites": 0
+        },
+        {
+          "frame": 25,
+          "event": "jump",
+          "stage": 1,
+          "x": 257.8,
+          "y": 529.01,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 28,
+          "event": "wind",
+          "stage": 1,
+          "x": 271.9,
+          "y": 498.86,
+          "roof": -1,
+          "kites": 0
+        },
+        {
+          "frame": 103,
+          "event": "land",
+          "stage": 1,
+          "x": 624.4,
+          "y": 330,
+          "roof": 1,
+          "kites": 0
+        },
+        {
+          "frame": 114,
+          "event": "kite",
+          "stage": 1,
+          "x": 676.1,
+          "y": 330,
+          "roof": 1,
+          "kites": 1
+        },
+        {
+          "frame": 201,
+          "event": "next",
+          "stage": 2,
+          "x": 125,
+          "y": 552,
+          "roof": 0,
+          "kites": 1
+        },
+        {
+          "frame": 229,
+          "event": "jump",
+          "stage": 2,
+          "x": 246.9,
+          "y": 541.01,
+          "roof": -1,
+          "kites": 1
+        },
+        {
+          "frame": 271,
+          "event": "land",
+          "stage": 2,
+          "x": 444.3,
+          "y": 465,
+          "roof": 1,
+          "kites": 1
+        }
+      ],
+      "final": {
+        "mode": "play",
+        "level": 1,
+        "count": 1,
+        "tick": 152,
+        "elapsed": 266,
+        "falls": 0,
+        "delay": 0,
+        "flash": 0,
+        "event": "",
+        "x": 365.1283261081432,
+        "y": 465,
+        "vx": 0,
+        "vy": 0,
+        "roof": 1,
+        "checkpoint": 0,
+        "coyote": 6,
+        "buffer": 0,
+        "lift": 0,
+        "wind": false,
+        "held": false,
+        "facing": 1
+      },
+      "screenshot": "evidence/R7.png"
+    }
+  ]
+}

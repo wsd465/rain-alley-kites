@@ -1,0 +1,9 @@
+> node --version
+v24.24.0
+> node -p "require('os').type()+' '+require('os').release()+' '+process.arch"
+Windows_NT 10.0.19045 x64
+> node -p "require('playwright/package.json').version"
+1.62.1
+> node tests/browser-check.cjs qa-output
+chrome 159.0.8154.108 offline 7/7, keyboard 3/3, restart, fall, pause, starter and evidence OK
+msedge 159.0.4402.78 offline 7/7, keyboard 3/3, restart, fall, pause, starter and evidence OK

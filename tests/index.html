@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雨巷风筝 · 验收回放</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:36px 5vw;max-width:1440px;font:16px/1.7 "Microsoft YaHei",sans-serif;color:#173d3b;background:#faf5e7}
+header,.row{display:flex;align-items:center;gap:16px;flex-wrap:wrap}header{justify-content:space-between;border-bottom:2px solid #184640;padding-bottom:20px}
+h1{font:42px KaiTi,serif;margin:0}h2{font-size:21px}p{margin:4px 0;color:#476461}button,a{font:inherit;color:inherit}
+button{border:none;padding:10px 24px;border-radius:6px;background:#b93925;color:white;cursor:pointer}button+button{background:#174e4b}button:disabled{opacity:.4}
+section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px}
+article{border-radius:9px;overflow:hidden;border:1px solid #c5cebd;background:#fffdf6}
+canvas{width:100%;display:block}article>div{padding:14px}strong{color:#137356}strong.bad{color:#b93925}
+pre{font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}summary{cursor:pointer}
+dialog{width:min(1000px,92vw);border:0;border-radius:10px;background:#faf5e7;color:inherit}
+dialog::backdrop{background:#0c272ce6}dialog canvas{max-height:70vh;object-fit:contain}
+dialog .row{justify-content:space-between;margin-top:12px}article button{float:right;padding:4px 10px;font-size:14px;background:#174e4b}
+</style>
+<header><div><h1>雨巷风筝 · 验收回放</h1><p>固定步长 60 Hz　/　初始场景独立复位　/　离线执行</p></div>
+<div class="row"><a href="../reference/index.html">进入游戏</a><button id="run">运行全部测试</button><button id="save" disabled>下载 JSON</button></div></header>
+<h2 id="status" aria-live="polite">点击运行，查看 7 组操作的预期值、实测值和最终画面。</h2><section></section>
+<dialog><canvas width="1280" height="720"></canvas><div class="row"><span></span><button onclick="this.closest('dialog').close()">关闭回放</button></div></dialog>
+<script src="../reference/game.js"></script><script src="../reference/art.js"></script>
+<script src="../reference/view.js"></script><script src="replay.js"></script>
+<script>
+const run=document.querySelector('#run'),save=document.querySelector('#save'),list=document.querySelector('section'),statusLine=document.querySelector('#status');
+let report;
+const modal=document.querySelector('dialog'),render=makeView(modal.querySelector('canvas'));
+let raf;
+modal.onclose=()=>cancelAnimationFrame(raf);
+function animate(r){
+  const {log}=Replay.simulate(r.input);
+  modal.showModal();
+  let start;
+  function frame(now){
+    if(!modal.open)return;
+    start??=now;
+    const f=Math.min(log.length-1,Math.floor((now-start)*.06));
+    render(log[f],f);modal.querySelector('span').textContent=r.id+'　'+r.name+'　'+(f+1)+' / '+log.length;
+    if(f<log.length-1)raf=requestAnimationFrame(frame)
+  }
+  raf=requestAnimationFrame(frame)
+}
+run.onclick=()=>{
+  list.replaceChildren();save.disabled=true;statusLine.textContent='正在回放…';
+  const results=Replay.run(),passed=results.filter(r=>r.pass).length;
+  report={game:'雨巷风筝',version:'1.0.0',timeUTC:new Date().toISOString(),browser:navigator.userAgent,hz:60,passed,total:results.length,results};
+  const canvas=document.createElement('canvas');canvas.width=1280;canvas.height=720;
+  const draw=makeView(canvas);
+  for(const r of results){
+    const a=document.createElement('article');a.id=r.id;
+    a.innerHTML='<canvas width="1280" height="720"></canvas><div><strong></strong><p></p><details><summary>预期值、实测值与输入记录</summary><pre></pre></details></div>';
+    const strong=a.querySelector('strong');
+    const play=document.createElement('button');play.textContent='看回放';play.onclick=()=>animate(r);strong.before(play);
+    strong.textContent=(r.pass?'通过':'失败')+' · '+r.id+'　'+r.name;
+    if(!r.pass)strong.className='bad';
+    a.querySelector('p').textContent='最高脚底 Y '+r.minimumFootY+'　风筝 '+r.final.count+' / 3　落水 '+r.final.falls+' 次';
+    a.querySelector('pre').textContent=JSON.stringify(r,null,2);
+    draw(r.final,r.frames);a.querySelector('canvas').getContext('2d').drawImage(canvas,0,0);list.append(a)
+  }
+  statusLine.textContent=passed+' / '+results.length+' 通过　·　'+(passed===results.length?'全部符合预期':'请检查未通过的项目');
+  save.disabled=false;
+};
+save.onclick=()=>{
+  const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:'application/json'}));
+  const a=document.createElement('a');a.href=url;a.download='rainkite-results.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
+};
+</script></html>
